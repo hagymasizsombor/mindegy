@@ -1,0 +1,15 @@
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\bin\Debug\net10.0\doga.exe
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\bin\Debug\net10.0\doga.deps.json
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\bin\Debug\net10.0\doga.runtimeconfig.json
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\bin\Debug\net10.0\doga.dll
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\bin\Debug\net10.0\doga.pdb
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.AssemblyInfoInputs.cache
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.AssemblyInfo.cs
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.csproj.CoreCompileInputs.cache
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.dll
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\refint\doga.dll
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.pdb
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.genruntimeconfig.cache
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\ref\doga.dll
+C:\Users\hagymasi.zsombor\Desktop\mindegy\doga\obj\Debug\net10.0\doga.csproj.Up2Date
